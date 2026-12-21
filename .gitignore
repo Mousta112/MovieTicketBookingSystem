@@ -1,0 +1,13 @@
+/build/
+/out/
+/dist/
+/nbproject/private/
+*.class
+*.log
+cinema-v1.dat
+cinema.tmp
+cinema.lock
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
